@@ -1,55 +1,209 @@
-english:
-  - Trump
-  - Truth Social
-  - Iran
-  - Israel
-  - Hormuz
-  - oil
-  - Brent
-  - WTI
-  - sanctions
-  - ceasefire
-  - missile
-  - strike
-  - war
-  - Fed
-  - Powell
-  - CPI
-  - PPI
-  - NFP
-  - tariffs
-  - China
-  - Taiwan
-  - BlackRock
-  - ETF
-  - Coinbase
-  - Binance
-  - Hyperliquid
-  - stablecoin
-  - Clarity Act
-  - SEC
-russian:
-  - Трамп
-  - Иран
-  - Израиль
-  - Ормуз
-  - нефть
-  - санкции
-  - удар
-  - война
-  - перемирие
-  - ФРС
-  - инфляция
-  - ETF
-  - биткоин
-  - ликвидации
-  - шорт-сквиз
-  - альтсезон
-importance_scale:
-  0: noise
-  1: watch
-  2: important
-  3: market_moving_possible
-  4: urgent
-  5: critical_risk
+# Public RSS/Atom feeds for fast personal monitoring.
+# Fastest professional sources are still paid wires/APIs: Reuters, AP, Bloomberg,
+# Dow Jones/WSJ, Factiva, Refinitiv/Eikon, Bloomberg Terminal.
+sources:
+  us:
+    - name: AP Top News
+      url: https://apnews.com/index.rss
+      priority: 5
+    - name: CNN Latest
+      url: http://rss.cnn.com/rss/cnn_latest.rss
+      priority: 4
+    - name: CNN World
+      url: http://rss.cnn.com/rss/edition_world.rss
+      priority: 4
+    - name: Fox News Latest
+      url: https://moxie.foxnews.com/google-publisher/latest.xml
+      priority: 4
+    - name: Fox News World
+      url: https://moxie.foxnews.com/google-publisher/world.xml
+      priority: 4
+    - name: ABC News World
+      url: https://abcnews.go.com/abcnews/internationalheadlines
+      priority: 3
+    - name: CBS News World
+      url: https://www.cbsnews.com/latest/rss/world
+      priority: 3
+    - name: NBC News World
+      url: https://feeds.nbcnews.com/nbcnews/public/world
+      priority: 3
+    - name: NPR World
+      url: https://feeds.npr.org/1004/rss.xml
+      priority: 3
+  israel:
+    - name: Times of Israel
+      url: https://www.timesofisrael.com/feed/
+      priority: 5
+    - name: The Jerusalem Post Breaking News
+      url: https://www.jpost.com/rss/rssfeedsheadlines.aspx
+      priority: 5
+    - name: The Jerusalem Post Middle East
+      url: https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx
+      priority: 4
+    - name: The Jerusalem Post Iran News
+      url: https://www.jpost.com/rss/rssfeedsiran
+      priority: 4
+    - name: Israel National News
+      url: https://www.israelnationalnews.com/Rss.aspx?act=.1
+      priority: 4
+    - name: Israel National News Briefs
+      url: https://www.israelnationalnews.com/Rss.aspx
+      priority: 4
+    - name: Ynetnews
+      url: https://www.ynetnews.com/Integration/StoryRss3082.xml
+      priority: 4
+    - name: Haaretz Latest
+      url: https://www.haaretz.com/srv/haaretz-latest-news-rss
+      priority: 3
+  middle_east_context:
+    - name: BBC Middle East
+      url: https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
+      priority: 3
+    - name: BBC World
+      url: https://feeds.bbci.co.uk/news/world/rss.xml
+      priority: 2
 
+semantic_core:
+  people:
+    - Trump
+    - Donald Trump
+    - Netanyahu
+    - Benjamin Netanyahu
+    - Khamenei
+    - Ali Khamenei
+    - Pezeshkian
+    - IRGC
+    - Revolutionary Guard
+    - Houthis
+    - Hezbollah
+    - Hamas
+  countries_places:
+    - Iran
+    - Iranian
+    - Israel
+    - Israeli
+    - United States
+    - US
+    - U.S.
+    - America
+    - Gaza
+    - Lebanon
+    - Syria
+    - Iraq
+    - Yemen
+    - Red Sea
+    - Persian Gulf
+    - Gulf
+    - Strait of Hormuz
+    - Hormuz
+    - Tehran
+    - Tel Aviv
+    - Haifa
+    - Jerusalem
+  conflict:
+    - attack
+    - attacks
+    - strike
+    - strikes
+    - airstrike
+    - missile
+    - missiles
+    - drone
+    - drones
+    - ballistic
+    - war
+    - combat
+    - fighting
+    - escalation
+    - retaliation
+    - ceasefire
+    - truce
+    - hostage
+    - nuclear
+    - uranium
+    - enrichment
+    - sanctions
+    - military
+    - troops
+    - carrier
+    - destroyer
+    - air defense
+    - interception
+  markets_energy:
+    - oil
+    - crude
+    - Brent
+    - WTI
+    - energy
+    - tanker
+    - shipping
+    - blockade
+    - supply
+    - OPEC
+    - natural gas
+    - LNG
+    - gold
+    - dollar
+    - Treasury yields
+    - risk-off
+  russian:
+    - Трамп
+    - Иран
+    - иранский
+    - Израиль
+    - израильский
+    - Ормуз
+    - Ормузский пролив
+    - нефть
+    - Брент
+    - WTI
+    - атака
+    - удар
+    - ракетный удар
+    - беспилотник
+    - дрон
+    - война
+    - боевые действия
+    - эскалация
+    - перемирие
+    - санкции
+    - ядерный
+    - обогащение урана
+    - КСИР
+    - Хезболла
+    - ХАМАС
+    - хуситы
+
+importance_rules:
+  5:
+    - Strait of Hormuz
+    - Hormuz
+    - Ормуз
+    - nuclear
+    - uranium
+    - ядерный
+    - ракетный удар
+    - ballistic
+    - missile strike
+    - oil tanker
+    - blockade
+  4:
+    - Iran
+    - Israel
+    - Israeli
+    - attack
+    - strike
+    - drone
+    - missile
+    - oil
+    - Brent
+    - WTI
+    - sanctions
+  3:
+    - Trump
+    - Netanyahu
+    - Khamenei
+    - ceasefire
+    - Hezbollah
+    - Houthis
+    - Hamas

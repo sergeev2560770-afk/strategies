@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.tmp/
 .streamlit/secrets.toml
 data/*.db
 data/*.sqlite
@@ -11,4 +12,3 @@ data/*.sqlite
 !08_exports/.gitkeep
 12_screenshots/*
 !12_screenshots/.gitkeep
-
