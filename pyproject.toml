@@ -1,0 +1,11 @@
+[project]
+name = "pavel-omni-lab"
+version = "0.1.0"
+description = "Read-only STORM/OMNI crypto analytics desk scaffold."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

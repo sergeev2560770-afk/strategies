@@ -1,0 +1,55 @@
+english:
+  - Trump
+  - Truth Social
+  - Iran
+  - Israel
+  - Hormuz
+  - oil
+  - Brent
+  - WTI
+  - sanctions
+  - ceasefire
+  - missile
+  - strike
+  - war
+  - Fed
+  - Powell
+  - CPI
+  - PPI
+  - NFP
+  - tariffs
+  - China
+  - Taiwan
+  - BlackRock
+  - ETF
+  - Coinbase
+  - Binance
+  - Hyperliquid
+  - stablecoin
+  - Clarity Act
+  - SEC
+russian:
+  - Трамп
+  - Иран
+  - Израиль
+  - Ормуз
+  - нефть
+  - санкции
+  - удар
+  - война
+  - перемирие
+  - ФРС
+  - инфляция
+  - ETF
+  - биткоин
+  - ликвидации
+  - шорт-сквиз
+  - альтсезон
+importance_scale:
+  0: noise
+  1: watch
+  2: important
+  3: market_moving_possible
+  4: urgent
+  5: critical_risk
+

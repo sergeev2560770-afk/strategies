@@ -1,0 +1,54 @@
+core:
+  - BTC
+  - ETH
+  - SOL
+  - HYPE
+  - BNB
+  - XRP
+ai_infrastructure:
+  - ARKM
+  - GRT
+  - PYTH
+  - AKT
+  - ATH
+  - FET
+  - TAO
+  - RNDR
+  - NEAR
+privacy:
+  - XMR
+  - ZEC
+  - DASH
+high_beta_retail:
+  - DOGE
+  - PEPE
+  - WIF
+  - BONK
+  - PENGU
+  - ENA
+  - APT
+  - SUI
+  - SEI
+  - ICP
+  - WLD
+macro:
+  - QQQ
+  - SPY
+  - SPX
+  - NDX
+  - NVDA
+  - AMD
+  - INTC
+  - TSLA
+  - DXY
+  - US10Y
+  - VIX
+  - MOVE
+commodities:
+  - WTI
+  - Brent
+  - Gold
+  - Silver
+  - Copper
+  - Natural Gas
+

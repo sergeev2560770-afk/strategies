@@ -1,0 +1,27 @@
+strategies:
+  STORM-360:
+    purpose: Fast live-desk decision loop.
+    must_check:
+      - macro
+      - BTC
+      - liquidity
+      - derivatives
+      - order_flow
+      - technicals
+      - news
+      - crowd
+      - risk
+      - journal
+  OMNI-SYNTHESIS:
+    purpose: Deep analytical report.
+  HYPE Candy Long:
+    purpose: Controlled long setup for HYPE only.
+  Pump and Dump 2:
+    purpose: Short strategy for overheated coins.
+  Macro swing:
+    purpose: BTC, ETH, oil, gold, silver, NVDA and QQQ swing mode.
+  Intraday scalp:
+    purpose: Order book, CScalp, Bookmap and 1-5 minute execution.
+  Rotation scanner:
+    purpose: Find alts that begin moving before the broader market.
+

@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+data/*.db
+data/*.sqlite
+11_logs/*.log
+08_exports/*
+!08_exports/.gitkeep
+12_screenshots/*
+!12_screenshots/.gitkeep
+
